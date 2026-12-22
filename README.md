@@ -1,4 +1,5 @@
 # Hardened Debian Builder
+# Lost interest and very likely this news development and honestly you will be quite lucky if it will actually be in a functional state but leave an issue and I will feel compelled to fix it
 
 This project provides a comprehensive set of scripts designed to **build and customize your own hardened Debian-based operating system**. It generates a bootable **ISO installer** that enables the **creation** of a secure computing environment. This environment features full-disk encryption (LUKS2), a custom-tuned kernel, CPU-optimized libraries, and various system-level security and privacy mitigations tailored to your needs.
 
